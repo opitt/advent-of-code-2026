@@ -28,9 +28,14 @@ def part1_v2(prog):
 print(part1_v2(PROG))
 
 # Part 2 ---------
+# identify the number of times each color appears in the program and sort them in order of 
+# their distance from the starting point (r). Then, create a new program that consists of 
+# the colors in order of their distance from the starting point, with each color appearing the number of times 
+# it appears in the original program. Finally, calculate the distance the robot must travel for this new program.
+
 current, distance = "", 0
 newprog = ""
-base = "rvbgyo"  # oygbv"
+base = "rvbgyo"
 while len(base):
     col = base[0]
     base = base[1:]
